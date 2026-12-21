@@ -25,7 +25,8 @@ public enum PasswordChangeReason
   PASSWORD_CHANGE_REASON_RESET(1),
   /**
    * <pre>
-   * The policy collects a password from a new user.
+   * The policy collects a password at sign-up. Also asked of a user whose earlier password the
+   * first proof of their address removed.
    * </pre>
    *
    * <code>PASSWORD_CHANGE_REASON_SIGN_UP = 2;</code>
@@ -69,7 +70,8 @@ public enum PasswordChangeReason
   public static final int PASSWORD_CHANGE_REASON_RESET_VALUE = 1;
   /**
    * <pre>
-   * The policy collects a password from a new user.
+   * The policy collects a password at sign-up. Also asked of a user whose earlier password the
+   * first proof of their address removed.
    * </pre>
    *
    * <code>PASSWORD_CHANGE_REASON_SIGN_UP = 2;</code>
